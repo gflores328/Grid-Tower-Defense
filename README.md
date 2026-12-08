@@ -8,7 +8,7 @@ Made in Unity.
 ## Grid System
 Using the Unity coordinates, a grid is created by storing those coordinates in an array. A grid manager is used to keep track of what the coordinates of the grid are and what cells of the grid are occupied.
 ### Grid Manager Features 
-- Functions to display and resize the grid in engine using a context menu function
+- Functions to display and resize the grid in editor using a context menu function
 <img width="382" height="353" alt="image" src="https://github.com/user-attachments/assets/ade442a5-aa3a-4550-bcf5-8befd394b1a1" />
 
 - Raycast to detect the current coordinate that the mouse is hovered over
